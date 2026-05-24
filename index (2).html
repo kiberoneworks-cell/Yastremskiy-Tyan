@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Семен Тянка Канекевич | ОНИИИИ ЧАААААН</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0a0f1f 0%, #0c1225 100%);
+            color: #eef2ff;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* стилизация контейнера */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        /* хедер с громким именем */
+        .hero {
+            margin-bottom: 3rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(249, 115, 22, 0.2);
+            backdrop-filter: blur(4px);
+            padding: 0.4rem 1rem;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: #f97316;
+            border: 1px solid rgba(249, 115, 22, 0.4);
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ffffff, #facc15, #f97316);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.5rem;
+        }
+
+        .catchphrase {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #facc15;
+            text-shadow: 0 0 8px rgba(250, 204, 21, 0.4);
+            margin: 0.5rem 0 0.25rem;
+            cursor: pointer;
+            transition: transform 0.2s ease, text-shadow 0.2s;
+            display: inline-block;
+        }
+
+        .catchphrase:hover {
+            transform: scale(1.02);
+            text-shadow: 0 0 18px #f97316;
+        }
+
+        .hero-sub {
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 1rem auto 0;
+            font-size: 1.1rem;
+        }
+
+        /* секция обо мне */
+        .about-section {
+            background: rgba(30, 41, 59, 0.5);
+            backdrop-filter: blur(4px);
+            border-radius: 2rem;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            transition: all 0.3s;
+        }
+
+        .about-grid {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .about-icon {
+            flex-shrink: 0;
+            background: linear-gradient(145deg, #f97316, #ea580c);
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.5rem;
+            box-shadow: 0 15px 35px rgba(249, 115, 22, 0.3);
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.75rem;
+            display: inline-flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .about-text p {
+            color: #cbd5e1;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 1rem;
+        }
+
+        .skills span {
+            background: #1e293b;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border-left: 3px solid #f97316;
+        }
+
+        /* секция проектов */
+        .projects-section {
+            margin: 3rem 0;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+            border-left: 4px solid #f97316;
+            padding-left: 1rem;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .project-count {
+            background: #f97316;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .project-card {
+            background: #1e293b;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            transition: all 0.25s cubic-bezier(0.2, 0, 0, 1);
+            border: 1px solid rgba(56, 189, 248, 0.1);
+            backdrop-filter: blur(2px);
+            cursor: pointer;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            border-color: #f97316;
+            box-shadow: 0 25px 30px -15px rgba(249, 115, 22, 0.2);
+            background: #263349;
+        }
+
+        .card-icon {
+            font-size: 2.2rem;
+            color: #facc15;
+            margin-bottom: 1.2rem;
+        }
+
+        .project-card h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 0.6rem;
+        }
+
+        .project-desc {
+            color: #cbd5e6;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 1rem 0 0.5rem;
+        }
+
+        .tech {
+            background: #0f172a;
+            padding: 0.2rem 0.7rem;
+            border-radius: 30px;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: #facc15;
+            letter-spacing: 0.3px;
+        }
+
+        .project-footer {
+            margin-top: 1rem;
+            display: flex;
+            justify-content: flex-start;
+            font-size: 0.75rem;
+            color: #94a3b8;
+        }
+
+        .project-footer i {
+            margin-right: 0.25rem;
+        }
+
+        /* секция гифки */
+        .gif-section {
+            margin: 3rem 0 2rem;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.25);
+            border-radius: 2rem;
+            padding: 1.5rem;
+            backdrop-filter: blur(4px);
+            border: 1px dashed rgba(249, 115, 22, 0.5);
+        }
+        .gif-section h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: #facc15;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        .gif-wrapper {
+            display: inline-block;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 35px -10px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease;
+            max-width: 100%;
+        }
+        .gif-wrapper:hover {
+            transform: scale(1.02);
+        }
+        .gif-wrapper iframe {
+            display: block;
+            border: none;
+            width: 100%;
+            max-width: 498px;
+            height: auto;
+            aspect-ratio: 1 / 1;
+        }
+        .gif-caption {
+            margin-top: 0.8rem;
+            font-size: 0.8rem;
+            color: #94a3b8;
+        }
+        .gif-caption i {
+            color: #f97316;
+            margin-right: 4px;
+        }
+
+        /* футер */
+        .footer {
+            margin-top: 4rem;
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(71, 85, 105, 0.5);
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+
+        .social-links a {
+            color: #94a3b8;
+            margin: 0 0.7rem;
+            font-size: 1.2rem;
+            transition: color 0.2s;
+        }
+
+        .social-links a:hover {
+            color: #f97316;
+        }
+
+        @media (max-width: 760px) {
+            .container {
+                padding: 1.5rem;
+            }
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .catchphrase {
+                font-size: 1.4rem;
+            }
+            .about-grid {
+                flex-direction: column;
+                text-align: center;
+            }
+            .section-header {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Герой с ФИО и легендарной фразой -->
+    <div class="hero">
+        <div class="hero-badge">
+            <i class="fas fa-bolt"></i> ПОЛНОЕ ИМЯ
+        </div>
+        <h1>Семен Тянка Канекевич</h1>
+        <div class="catchphrase" id="magicPhrase">
+            <i class="fas fa-volume-up"></i> ОНИИИИ ЧАААААН
+        </div>
+        <p class="hero-sub">Веб-создатель, энтузиаст чая, генератор цифровых эмоций</p>
+    </div>
+
+    <!-- Описание меня (about) -->
+    <div class="about-section">
+        <div class="about-grid">
+            <div class="about-icon">
+                <i class="fas fa-user-astronaut"></i>
+            </div>
+            <div class="about-text">
+                <h2>
+                    <span>Привет, я Семён</span>
+                    <i class="fas fa-mug-hot" style="color:#facc15;"></i>
+                </h2>
+                <p>
+                    Меня зовут <strong>Семен Тянка Канекевич</strong>, но в мире разработки я известен как <strong class="catchphrase-mini" style="color:#f97316;">«ОНИИИИ ЧАААААН»</strong> — 
+                    мой манифест дерзости и творчества. Создаю не просто сайты, а полноценные впечатления. 
+                    Обожаю смешивать frontend-магию, неожиданные решения и эстетику аниме-культуры. 
+                    Каждый мой проект — это маленькая вселенная с душой, юмором и взрывным характером 🚀
+                </p>
+                <p>
+                    🔥 <strong>Миссия:</strong> ломать шаблоны, добавлять везде щепотку «тяночки» и доказывать, 
+                    что код может быть ярким как чай с бергамотом. В работе использую современный стек, 
+                    дружу с дизайном и всегда добавляю секретный ингредиент — искренность.
+                </p>
+                <div class="skills">
+                    <span>React / Vue</span>
+                    <span>JavaScript (ES6+)</span>
+                    <span>CSS-алхимия</span>
+                    <span>Node.js</span>
+                    <span>Анимации & GSAP</span>
+                    <span>Чайный сомелье 🍵</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Секция проектов (список моих проектов) -->
+    <div class="projects-section">
+        <div class="section-header">
+            <h2><i class="fas fa-rocket"></i> Мои проекты</h2>
+            <div class="project-count" id="projectCounter">0 проектов</div>
+        </div>
+        <div id="projectsContainer" class="projects-grid">
+            <!-- Сюда через JS будет динамически вставлен список проектов -->
+            <div style="text-align:center; grid-column:1/-1; padding:3rem;">Загрузка галактики проектов...</div>
+        </div>
+    </div>
+
+    <!-- ДОБАВЛЕННАЯ ГИФКА В КОНЦЕ (по требованию) -->
+    <div class="gif-section">
+        <h3><i class="fas fa-cat"></i> мой цифровой дух — танец котят <i class="fas fa-music"></i></h3>
+        <div class="gif-wrapper">
+            <!-- Встраивание гифки через iframe Tenor (прямая ссылка на GIF-контент) -->
+            <iframe src="https://tenor.com/embed/12905078427869347342" 
+                    title="Cats Dance Ai Cat Kitty Car Dancing Cool Funny Gif Every Day GIF" 
+                    frameborder="0" 
+                    allowfullscreen>
+            </iframe>
+        </div>
+        <div class="gif-caption">
+            <i class="fas fa-link"></i> источник: Tenor — два котика задают ритм | настрой на продуктивную волну
+        </div>
+    </div>
+
+    <!-- футер с соцсетями (декоративно) -->
+    <div class="footer">
+        <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>© 2026 Семен Тянка Канекевич | Все права на «ОНИИИИ ЧАААААН» защищены кринжем и любовью</p>
+        <p style="font-size:0.7rem; margin-top:6px;"><i class="fas fa-coffee"></i> "Код, чай и бесконечный движ"</p>
+    </div>
+</div>
+
+<script>
+    (function() {
+        // ---------- ДАННЫЕ МОИХ ПРОЕКТОВ (список проектов) ----------
+        const projectsData = [
+            {
+                title: "Чайная церемония 3.0",
+                description: "Веб-платформа для подбора чая по настроению, с визуальными ритуалами и чат-комнатами для чайных гурманов.",
+                tech: ["Vue 3", "Pinia", "Firebase", "Framer Motion"],
+                icon: "fa-mug-hot"
+            },
+            {
+                title: "Тянка Мемори",
+                description: "Интерактивная игра на развитие памяти с персонажами аниме и уникальными звуковыми эффектами. Топ рейтинг среди фанатов.",
+                tech: ["React", "Redux Toolkit", "GSAP"],
+                icon: "fa-brain"
+            },
+            {
+                title: "ОНИИИИ ЧАААААН Генератор",
+                description: "Генератор эпичных кричалок с ИИ-подбором интонации. Интеграция с микрофоном, волшебные пресеты для стримеров.",
+                tech: ["JavaScript", "Web Audio API", "TensorFlow.js"],
+                icon: "fa-microphone-alt"
+            },
+            {
+                title: "Косплей Галактика",
+                description: "Социальная сеть для косплея: портфолио, ивент-календарь и AR-примерка образов.",
+                tech: ["Next.js", "Three.js", "MongoDB"],
+                icon: "fa-user-astronaut"
+            },
+            {
+                title: "Кибертян Dashboard",
+                description: "Аналитическая панель для креаторов с киберпанк-дизайном, графиками и виджетами уведомлений.",
+                tech: ["Svelte", "D3.js", "Tailwind"],
+                icon: "fa-chart-line"
+            },
+            {
+                title: "АстроЧат: Космический канал",
+                description: "Анонимный чат с нейросетью, который генерирует астропрогнозы и мемы про космос.",
+                tech: ["Socket.io", "Express", "OpenAI API"],
+                icon: "fa-comments"
+            }
+        ];
+
+        // Элементы DOM
+        const container = document.getElementById('projectsContainer');
+        const counterSpan = document.getElementById('projectCounter');
+
+        // Функция отрисовки карточек проектов
+        function renderProjects() {
+            if (!container) return;
+            container.innerHTML = '';
+            
+            projectsData.forEach(project => {
+                const card = document.createElement('div');
+                card.className = 'project-card';
+                card.setAttribute('data-project', project.title);
+                
+                const iconHtml = `<div class="card-icon"><i class="fas ${project.icon}"></i></div>`;
+                const techHtml = `
+                    <div class="tech-stack">
+                        ${project.tech.map(t => `<span class="tech">${t}</span>`).join('')}
+                    </div>
+                `;
+                const footerHtml = `
+                    <div class="project-footer">
+                        <i class="fas fa-code-branch"></i> интерактивный прототип
+                    </div>
+                `;
+                
+                card.innerHTML = `
+                    ${iconHtml}
+                    <h3>${project.title}</h3>
+                    <div class="project-desc">${project.description}</div>
+                    ${techHtml}
+                    ${footerHtml}
+                `;
+                
+                card.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    console.log(`🔥 Открыт проект: ${project.title} | "ОНИИИИ ЧАААААН одобряет!"`);
+                    const originalTitle = card.querySelector('h3').innerHTML;
+                    card.querySelector('h3').innerHTML = `✨ ${project.title} ✨`;
+                    setTimeout(() => {
+                        if(card.querySelector('h3')) card.querySelector('h3').innerHTML = originalTitle;
+                    }, 400);
+                });
+                
+                container.appendChild(card);
+            });
+            
+            if (counterSpan) {
+                counterSpan.textContent = `${projectsData.length} проектов`;
+            }
+        }
+
+        // "Магическая фраза" - клик по "ОНИИИИ ЧАААААН" вызывает спец-эффект
+        const magicElement = document.getElementById('magicPhrase');
+        if (magicElement) {
+            magicElement.addEventListener('click', function() {
+                const alertMsg = document.createElement('div');
+                alertMsg.innerText = '⚡ ОНИИИИ ЧАААААН! Ты активировал скрытую силу портфолио ⚡';
+                alertMsg.style.position = 'fixed';
+                alertMsg.style.bottom = '20px';
+                alertMsg.style.left = '50%';
+                alertMsg.style.transform = 'translateX(-50%)';
+                alertMsg.style.backgroundColor = '#f97316';
+                alertMsg.style.color = '#0f172a';
+                alertMsg.style.padding = '12px 24px';
+                alertMsg.style.borderRadius = '60px';
+                alertMsg.style.fontWeight = 'bold';
+                alertMsg.style.zIndex = '9999';
+                alertMsg.style.boxShadow = '0 10px 25px rgba(0,0,0,0.3)';
+                alertMsg.style.fontFamily = 'monospace';
+                alertMsg.style.backdropFilter = 'blur(10px)';
+                alertMsg.style.fontSize = '1rem';
+                document.body.appendChild(alertMsg);
+                setTimeout(() => {
+                    alertMsg.style.opacity = '0';
+                    setTimeout(() => alertMsg.remove(), 500);
+                }, 2000);
+                
+                document.body.style.transition = 'background 0.2s';
+                document.body.style.background = 'radial-gradient(circle at 30% 10%, #f97316, #0a0f1f)';
+                setTimeout(() => {
+                    document.body.style.background = 'linear-gradient(135deg, #0a0f1f 0%, #0c1225 100%)';
+                }, 400);
+            });
+        }
+        
+        console.log("%c🚀 Портфолио Семена Тянки Канекевича загружено! %cОНИИИИ ЧАААААН!", "color: #facc15; font-size: 16px; font-weight: bold;", "color: #f97316; font-size: 14px;");
+        console.table(projectsData.map(p => ({ Название: p.title, Технологии: p.tech.join(", ") })));
+        
+        renderProjects();
+    })();
+</script>
+</body>
+</html>
