@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Семен Тянка Канекевич | ОНИИИИ ЧАААААН</title>
+    <title>Семен Тянка Канекевич | ОНИИИИ ЧАААААН — фанковое портфолио</title>
     <!-- Google Fonts & Font Awesome -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
@@ -22,14 +22,13 @@
             scroll-behavior: smooth;
         }
 
-        /* стилизация контейнера */
         .container {
             max-width: 1280px;
             margin: 0 auto;
             padding: 2rem 1.5rem;
         }
 
-        /* хедер с громким именем */
+        /* хедер */
         .hero {
             margin-bottom: 3rem;
             text-align: center;
@@ -84,7 +83,7 @@
             font-size: 1.1rem;
         }
 
-        /* секция обо мне */
+        /* about */
         .about-section {
             background: rgba(30, 41, 59, 0.5);
             backdrop-filter: blur(4px);
@@ -150,7 +149,7 @@
             border-left: 3px solid #f97316;
         }
 
-        /* секция проектов */
+        /* проекты */
         .projects-section {
             margin: 3rem 0;
         }
@@ -235,22 +234,15 @@
             font-size: 0.7rem;
             font-weight: 500;
             color: #facc15;
-            letter-spacing: 0.3px;
         }
 
         .project-footer {
             margin-top: 1rem;
-            display: flex;
-            justify-content: flex-start;
             font-size: 0.75rem;
             color: #94a3b8;
         }
 
-        .project-footer i {
-            margin-right: 0.25rem;
-        }
-
-        /* секция гифки */
+        /* гифка */
         .gif-section {
             margin: 3rem 0 2rem;
             text-align: center;
@@ -264,8 +256,6 @@
             font-size: 1.2rem;
             margin-bottom: 1rem;
             color: #facc15;
-            font-weight: 600;
-            letter-spacing: 1px;
         }
         .gif-wrapper {
             display: inline-block;
@@ -286,14 +276,51 @@
             height: auto;
             aspect-ratio: 1 / 1;
         }
-        .gif-caption {
-            margin-top: 0.8rem;
-            font-size: 0.8rem;
-            color: #94a3b8;
+
+        /* Панель управления ФОНКОМ */
+        .funk-panel {
+            background: #0f172ad9;
+            backdrop-filter: blur(8px);
+            border-radius: 60px;
+            padding: 0.75rem 1.5rem;
+            margin: 2rem 0 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+            align-items: center;
+            border: 1px solid #f97316;
         }
-        .gif-caption i {
-            color: #f97316;
-            margin-right: 4px;
+        .funk-btn {
+            background: #f97316;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            font-weight: bold;
+            font-family: inherit;
+            color: #0f172a;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .funk-btn i {
+            font-size: 1rem;
+        }
+        .funk-btn:hover {
+            background: #fdba74;
+            transform: scale(1.02);
+            box-shadow: 0 0 10px #f97316;
+        }
+        .funk-status {
+            background: #1e293b;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #facc15;
         }
 
         /* футер */
@@ -305,117 +332,80 @@
             font-size: 0.85rem;
             color: #64748b;
         }
-
         .social-links a {
             color: #94a3b8;
             margin: 0 0.7rem;
             font-size: 1.2rem;
             transition: color 0.2s;
         }
-
         .social-links a:hover {
             color: #f97316;
         }
 
         @media (max-width: 760px) {
-            .container {
-                padding: 1.5rem;
-            }
-            .hero h1 {
-                font-size: 2.2rem;
-            }
-            .catchphrase {
-                font-size: 1.4rem;
-            }
-            .about-grid {
-                flex-direction: column;
-                text-align: center;
-            }
-            .section-header {
-                flex-direction: column;
-                gap: 0.5rem;
-            }
+            .container { padding: 1.5rem; }
+            .hero h1 { font-size: 2.2rem; }
+            .catchphrase { font-size: 1.4rem; }
+            .about-grid { flex-direction: column; text-align: center; }
         }
     </style>
 </head>
 <body>
 
 <div class="container">
-    <!-- Герой с ФИО и легендарной фразой -->
+    <!-- Герой -->
     <div class="hero">
-        <div class="hero-badge">
-            <i class="fas fa-bolt"></i> ПОЛНОЕ ИМЯ
-        </div>
+        <div class="hero-badge"><i class="fas fa-bolt"></i> ПОЛНОЕ ИМЯ</div>
         <h1>Семен Тянка Канекевич</h1>
         <div class="catchphrase" id="magicPhrase">
             <i class="fas fa-volume-up"></i> ОНИИИИ ЧАААААН
         </div>
-        <p class="hero-sub">Веб-создатель, энтузиаст чая, генератор цифровых эмоций</p>
+        <p class="hero-sub">Веб-создатель, энтузиаст чая, генератор цифровых эмоций + ФОНК</p>
     </div>
 
-    <!-- Описание меня (about) -->
+    <!-- About -->
     <div class="about-section">
         <div class="about-grid">
-            <div class="about-icon">
-                <i class="fas fa-user-astronaut"></i>
-            </div>
+            <div class="about-icon"><i class="fas fa-user-astronaut"></i></div>
             <div class="about-text">
-                <h2>
-                    <span>Привет, я Семён</span>
-                    <i class="fas fa-mug-hot" style="color:#facc15;"></i>
-                </h2>
-                <p>
-                    Меня зовут <strong>Семен Тянка Канекевич</strong>, но в мире разработки я известен как <strong class="catchphrase-mini" style="color:#f97316;">«ОНИИИИ ЧАААААН»</strong> — 
-                    мой манифест дерзости и творчества. Создаю не просто сайты, а полноценные впечатления. 
-                    Обожаю смешивать frontend-магию, неожиданные решения и эстетику аниме-культуры. 
-                    Каждый мой проект — это маленькая вселенная с душой, юмором и взрывным характером 🚀
-                </p>
-                <p>
-                    🔥 <strong>Миссия:</strong> ломать шаблоны, добавлять везде щепотку «тяночки» и доказывать, 
-                    что код может быть ярким как чай с бергамотом. В работе использую современный стек, 
-                    дружу с дизайном и всегда добавляю секретный ингредиент — искренность.
-                </p>
+                <h2><span>Привет, я Семён</span> <i class="fas fa-mug-hot" style="color:#facc15;"></i></h2>
+                <p>Меня зовут <strong>Семен Тянка Канекевич</strong>, но в мире разработки я известен как <strong style="color:#f97316;">«ОНИИИИ ЧАААААН»</strong> — мой манифест дерзости и творчества. Создаю не просто сайты, а полноценные впечатления. Обожаю смешивать frontend-магию, неожиданные решения и эстетику аниме-культуры. Каждый мой проект — это маленькая вселенная с душой, юмором и взрывным характером 🚀</p>
+                <p>🔥 <strong>Миссия:</strong> ломать шаблоны, добавлять везде щепотку «тяночки» и доказывать, что код может быть ярким как чай с бергамотом. А ещё я встроил в портфолио <strong class="funk-text">ANDERDINGUS FUNK</strong> — жми на проекты или кнопку, чтобы зарядиться ритмом!</p>
                 <div class="skills">
-                    <span>React / Vue</span>
-                    <span>JavaScript (ES6+)</span>
-                    <span>CSS-алхимия</span>
-                    <span>Node.js</span>
-                    <span>Анимации & GSAP</span>
-                    <span>Чайный сомелье 🍵</span>
+                    <span>React / Vue</span><span>JavaScript (ES6+)</span><span>CSS-алхимия</span>
+                    <span>Node.js</span><span>Анимации & GSAP</span><span>Чайный сомелье 🍵</span>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Секция проектов (список моих проектов) -->
+    <!-- Список проектов -->
     <div class="projects-section">
         <div class="section-header">
             <h2><i class="fas fa-rocket"></i> Мои проекты</h2>
             <div class="project-count" id="projectCounter">0 проектов</div>
         </div>
         <div id="projectsContainer" class="projects-grid">
-            <!-- Сюда через JS будет динамически вставлен список проектов -->
             <div style="text-align:center; grid-column:1/-1; padding:3rem;">Загрузка галактики проектов...</div>
         </div>
     </div>
 
-    <!-- ДОБАВЛЕННАЯ ГИФКА В КОНЦЕ (по требованию) -->
+    <!-- Панель УПРАВЛЕНИЯ ФОНКОМ -->
+    <div class="funk-panel">
+        <button id="toggleFunkBtn" class="funk-btn"><i class="fas fa-head-side-vr"></i> ANDERDINGUS FUNK (ритм)</button>
+        <span id="funkStatusLabel" class="funk-status"><i class="fas fa-volume-mute"></i> фонк выключен</span>
+        <span style="font-size:0.75rem; color:#cbd5e6;"><i class="fas fa-mouse-pointer"></i> клик по проекту или по фразе "ОНИИИИ ЧАААААН" — фанк-эффект!</span>
+    </div>
+
+    <!-- Гифка из Tenor -->
     <div class="gif-section">
         <h3><i class="fas fa-cat"></i> мой цифровой дух — танец котят <i class="fas fa-music"></i></h3>
         <div class="gif-wrapper">
-            <!-- Встраивание гифки через iframe Tenor (прямая ссылка на GIF-контент) -->
-            <iframe src="https://tenor.com/embed/12905078427869347342" 
-                    title="Cats Dance Ai Cat Kitty Car Dancing Cool Funny Gif Every Day GIF" 
-                    frameborder="0" 
-                    allowfullscreen>
-            </iframe>
+            <iframe src="https://tenor.com/embed/12905078427869347342" title="Cats Dance Ai Cat Kitty Car Dancing Cool Funny Gif Every Day GIF" frameborder="0" allowfullscreen></iframe>
         </div>
-        <div class="gif-caption">
-            <i class="fas fa-link"></i> источник: Tenor — два котика задают ритм | настрой на продуктивную волну
-        </div>
+        <div class="gif-caption" style="margin-top:0.8rem; font-size:0.8rem; color:#94a3b8;"><i class="fas fa-link"></i> источник: Tenor — два котика задают ритм</div>
     </div>
 
-    <!-- футер с соцсетями (декоративно) -->
     <div class="footer">
         <div class="social-links">
             <a href="#"><i class="fab fa-github"></i></a>
@@ -423,143 +413,257 @@
             <a href="#"><i class="fab fa-twitter"></i></a>
             <a href="#"><i class="fas fa-envelope"></i></a>
         </div>
-        <p>© 2026 Семен Тянка Канекевич | Все права на «ОНИИИИ ЧАААААН» защищены кринжем и любовью</p>
-        <p style="font-size:0.7rem; margin-top:6px;"><i class="fas fa-coffee"></i> "Код, чай и бесконечный движ"</p>
+        <p>© 2026 Семен Тянка Канекевич | Все права на «ОНИИИИ ЧАААААН» и ANDERDINGUS FUNK защищены</p>
+        <p style="font-size:0.7rem;"><i class="fas fa-coffee"></i> "Код, чай, фанк — бесконечный движ"</p>
     </div>
 </div>
 
 <script>
     (function() {
-        // ---------- ДАННЫЕ МОИХ ПРОЕКТОВ (список проектов) ----------
+        // ---------- ПРОЕКТЫ ----------
         const projectsData = [
-            {
-                title: "Чайная церемония 3.0",
-                description: "Веб-платформа для подбора чая по настроению, с визуальными ритуалами и чат-комнатами для чайных гурманов.",
-                tech: ["Vue 3", "Pinia", "Firebase", "Framer Motion"],
-                icon: "fa-mug-hot"
-            },
-            {
-                title: "Тянка Мемори",
-                description: "Интерактивная игра на развитие памяти с персонажами аниме и уникальными звуковыми эффектами. Топ рейтинг среди фанатов.",
-                tech: ["React", "Redux Toolkit", "GSAP"],
-                icon: "fa-brain"
-            },
-            {
-                title: "ОНИИИИ ЧАААААН Генератор",
-                description: "Генератор эпичных кричалок с ИИ-подбором интонации. Интеграция с микрофоном, волшебные пресеты для стримеров.",
-                tech: ["JavaScript", "Web Audio API", "TensorFlow.js"],
-                icon: "fa-microphone-alt"
-            },
-            {
-                title: "Косплей Галактика",
-                description: "Социальная сеть для косплея: портфолио, ивент-календарь и AR-примерка образов.",
-                tech: ["Next.js", "Three.js", "MongoDB"],
-                icon: "fa-user-astronaut"
-            },
-            {
-                title: "Кибертян Dashboard",
-                description: "Аналитическая панель для креаторов с киберпанк-дизайном, графиками и виджетами уведомлений.",
-                tech: ["Svelte", "D3.js", "Tailwind"],
-                icon: "fa-chart-line"
-            },
-            {
-                title: "АстроЧат: Космический канал",
-                description: "Анонимный чат с нейросетью, который генерирует астропрогнозы и мемы про космос.",
-                tech: ["Socket.io", "Express", "OpenAI API"],
-                icon: "fa-comments"
-            }
+            { title: "Чайная церемония 3.0", description: "Веб-платформа для подбора чая по настроению, с визуальными ритуалами и чат-комнатами для чайных гурманов.", tech: ["Vue 3", "Pinia", "Firebase", "Framer Motion"], icon: "fa-mug-hot" },
+            { title: "Тянка Мемори", description: "Интерактивная игра на развитие памяти с персонажами аниме и уникальными звуковыми эффектами. Топ рейтинг среди фанатов.", tech: ["React", "Redux Toolkit", "GSAP"], icon: "fa-brain" },
+            { title: "ОНИИИИ ЧАААААН Генератор", description: "Генератор эпичных кричалок с ИИ-подбором интонации. Интеграция с микрофоном, волшебные пресеты для стримеров.", tech: ["JavaScript", "Web Audio API", "TensorFlow.js"], icon: "fa-microphone-alt" },
+            { title: "Косплей Галактика", description: "Социальная сеть для косплея: портфолио, ивент-календарь и AR-примерка образов.", tech: ["Next.js", "Three.js", "MongoDB"], icon: "fa-user-astronaut" },
+            { title: "Кибертян Dashboard", description: "Аналитическая панель для креаторов с киберпанк-дизайном, графиками и виджетами уведомлений.", tech: ["Svelte", "D3.js", "Tailwind"], icon: "fa-chart-line" },
+            { title: "АстроЧат: Космический канал", description: "Анонимный чат с нейросетью, который генерирует астропрогнозы и мемы про космос.", tech: ["Socket.io", "Express", "OpenAI API"], icon: "fa-comments" }
         ];
 
-        // Элементы DOM
-        const container = document.getElementById('projectsContainer');
-        const counterSpan = document.getElementById('projectCounter');
+        // ----- ЗВУКОВАЯ СИСТЕМА (Web Audio) -----
+        let audioCtx = null;
+        let isFunkBackgroundOn = false;
+        let funkInterval = null;
+        let isAudioAllowed = false; // флаг, что контекст уже запущен по жесту
 
-        // Функция отрисовки карточек проектов
+        // Инициализация аудиоконтекста при первом взаимодействии
+        function initAudio() {
+            if (audioCtx !== null && audioCtx.state !== 'closed') return audioCtx;
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            return audioCtx;
+        }
+
+        // Генерация короткого "ФАНК-КЛИКА" (энергичный звук для нажатия)
+        async function playFunkClick() {
+            try {
+                let ctx = initAudio();
+                if (ctx.state === 'suspended') {
+                    await ctx.resume();
+                }
+                const now = ctx.currentTime;
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                const filter = ctx.createBiquadFilter();
+                osc.type = 'sawtooth';
+                osc.frequency.value = 320;
+                filter.type = 'lowpass';
+                filter.frequency.value = 800;
+                gain.gain.value = 0.25;
+                osc.connect(filter);
+                filter.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start();
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.25);
+                osc.frequency.exponentialRampToValueAtTime(120, now + 0.18);
+                osc.stop(now + 0.25);
+                // Добавим небольшой шум для "фанка"
+                const bufferSize = 4096;
+                const noiseNode = ctx.createScriptProcessor(bufferSize, 1, 1);
+                noiseNode.onaudioprocess = function(e) {
+                    const output = e.outputBuffer.getChannelData(0);
+                    for (let i = 0; i < bufferSize; i++) {
+                        output[i] = (Math.random() - 0.5) * 0.08;
+                    }
+                    noiseNode.disconnect();
+                };
+                noiseNode.connect(ctx.destination);
+                setTimeout(() => noiseNode.disconnect(), 100);
+            } catch(e) { console.warn("звук не удался", e); }
+        }
+
+        // НИЗКИЙ БАСОВЫЙ УДАР для фонового ритма (ANDERDINGUS FUNK)
+        async function playFunkBeat() {
+            try {
+                let ctx = initAudio();
+                if (ctx.state === 'suspended') await ctx.resume();
+                const now = ctx.currentTime;
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = 'triangle';
+                osc.frequency.value = 100;
+                gain.gain.value = 0.35;
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start();
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.2);
+                osc.stop(now + 0.2);
+                // небольшой "прихлоп"
+                const osc2 = ctx.createOscillator();
+                const gain2 = ctx.createGain();
+                osc2.type = 'square';
+                osc2.frequency.value = 440;
+                gain2.gain.value = 0.1;
+                osc2.connect(gain2);
+                gain2.connect(ctx.destination);
+                osc2.start();
+                gain2.gain.exponentialRampToValueAtTime(0.0001, now + 0.08);
+                osc2.stop(now + 0.08);
+            } catch(e) {}
+        }
+
+        // Запуск фонового ритма (интервал)
+        function startFunkRythm() {
+            if (funkInterval) clearInterval(funkInterval);
+            // Проигрываем бит каждые 0.95 сек (залипательный фанк)
+            funkInterval = setInterval(() => {
+                if (isFunkBackgroundOn && audioCtx && audioCtx.state !== 'closed') {
+                    playFunkBeat().catch(e=>console.log);
+                }
+            }, 950);
+        }
+
+        function stopFunkRythm() {
+            if (funkInterval) {
+                clearInterval(funkInterval);
+                funkInterval = null;
+            }
+        }
+
+        // Включение/выключение ФОНК-ритма
+        async function toggleFunkBackground() {
+            if (!audioCtx || audioCtx.state === 'closed') {
+                await initAudio();
+                if (audioCtx.state === 'suspended') await audioCtx.resume();
+            }
+            isFunkBackgroundOn = !isFunkBackgroundOn;
+            if (isFunkBackgroundOn) {
+                startFunkRythm();
+                document.getElementById('funkStatusLabel').innerHTML = '<i class="fas fa-music"></i> ANDERDINGUS FUNK ИГРАЕТ';
+                document.getElementById('toggleFunkBtn').style.background = "#facc15";
+                // дополнительно издаём звук, чтобы обозначить старт
+                playFunkBeat();
+            } else {
+                stopFunkRythm();
+                document.getElementById('funkStatusLabel').innerHTML = '<i class="fas fa-volume-mute"></i> фонк выключен';
+                document.getElementById('toggleFunkBtn').style.background = "#f97316";
+            }
+        }
+
+        // Функция для активации аудио по первому касанию (политика браузера)
+        async function enableAudioOnFirstClick() {
+            if (audioCtx && audioCtx.state === 'running') return;
+            if (!audioCtx) initAudio();
+            if (audioCtx && audioCtx.state === 'suspended') {
+                await audioCtx.resume();
+                console.log('🔊 аудио разблокировано');
+                // можно сыграть приветственный звук
+                playFunkClick();
+            }
+        }
+
+        // Обработчик для всех кликабельных элементов, чтобы издавать фанк-звук при нажатии
+        function attachFunkSoundToClickable(selectorOrElement) {
+            const elements = typeof selectorOrElement === 'string' 
+                ? document.querySelectorAll(selectorOrElement)
+                : [selectorOrElement];
+            elements.forEach(el => {
+                if (!el) return;
+                // Избегаем дублирования обработчиков
+                el.removeEventListener('click', funkClickHandler);
+                el.addEventListener('click', funkClickHandler);
+            });
+        }
+        
+        function funkClickHandler(e) {
+            e.stopPropagation();
+            // разблокируем аудио, если ещё нет
+            enableAudioOnFirstClick().then(() => {
+                playFunkClick();
+            }).catch(e=>console.warn);
+        }
+
+        // Рендер проектов (карточки)
         function renderProjects() {
+            const container = document.getElementById('projectsContainer');
+            const counterSpan = document.getElementById('projectCounter');
             if (!container) return;
             container.innerHTML = '';
-            
             projectsData.forEach(project => {
                 const card = document.createElement('div');
                 card.className = 'project-card';
                 card.setAttribute('data-project', project.title);
-                
-                const iconHtml = `<div class="card-icon"><i class="fas ${project.icon}"></i></div>`;
-                const techHtml = `
-                    <div class="tech-stack">
-                        ${project.tech.map(t => `<span class="tech">${t}</span>`).join('')}
-                    </div>
-                `;
-                const footerHtml = `
-                    <div class="project-footer">
-                        <i class="fas fa-code-branch"></i> интерактивный прототип
-                    </div>
-                `;
-                
                 card.innerHTML = `
-                    ${iconHtml}
+                    <div class="card-icon"><i class="fas ${project.icon}"></i></div>
                     <h3>${project.title}</h3>
                     <div class="project-desc">${project.description}</div>
-                    ${techHtml}
-                    ${footerHtml}
+                    <div class="tech-stack">${project.tech.map(t => `<span class="tech">${t}</span>`).join('')}</div>
+                    <div class="project-footer"><i class="fas fa-code-branch"></i> нажми — услышишь фанк</div>
                 `;
-                
-                card.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    console.log(`🔥 Открыт проект: ${project.title} | "ОНИИИИ ЧАААААН одобряет!"`);
-                    const originalTitle = card.querySelector('h3').innerHTML;
-                    card.querySelector('h3').innerHTML = `✨ ${project.title} ✨`;
-                    setTimeout(() => {
-                        if(card.querySelector('h3')) card.querySelector('h3').innerHTML = originalTitle;
-                    }, 400);
-                });
-                
                 container.appendChild(card);
             });
-            
-            if (counterSpan) {
-                counterSpan.textContent = `${projectsData.length} проектов`;
-            }
+            if (counterSpan) counterSpan.textContent = `${projectsData.length} проектов`;
+            // Добавляем звук на все карточки проектов
+            document.querySelectorAll('.project-card').forEach(card => {
+                card.removeEventListener('click', funkClickHandler);
+                card.addEventListener('click', funkClickHandler);
+            });
         }
 
-        // "Магическая фраза" - клик по "ОНИИИИ ЧАААААН" вызывает спец-эффект
-        const magicElement = document.getElementById('magicPhrase');
-        if (magicElement) {
-            magicElement.addEventListener('click', function() {
-                const alertMsg = document.createElement('div');
-                alertMsg.innerText = '⚡ ОНИИИИ ЧАААААН! Ты активировал скрытую силу портфолио ⚡';
-                alertMsg.style.position = 'fixed';
-                alertMsg.style.bottom = '20px';
-                alertMsg.style.left = '50%';
-                alertMsg.style.transform = 'translateX(-50%)';
-                alertMsg.style.backgroundColor = '#f97316';
-                alertMsg.style.color = '#0f172a';
-                alertMsg.style.padding = '12px 24px';
-                alertMsg.style.borderRadius = '60px';
-                alertMsg.style.fontWeight = 'bold';
-                alertMsg.style.zIndex = '9999';
-                alertMsg.style.boxShadow = '0 10px 25px rgba(0,0,0,0.3)';
-                alertMsg.style.fontFamily = 'monospace';
-                alertMsg.style.backdropFilter = 'blur(10px)';
-                alertMsg.style.fontSize = '1rem';
-                document.body.appendChild(alertMsg);
-                setTimeout(() => {
-                    alertMsg.style.opacity = '0';
-                    setTimeout(() => alertMsg.remove(), 500);
-                }, 2000);
-                
-                document.body.style.transition = 'background 0.2s';
-                document.body.style.background = 'radial-gradient(circle at 30% 10%, #f97316, #0a0f1f)';
-                setTimeout(() => {
-                    document.body.style.background = 'linear-gradient(135deg, #0a0f1f 0%, #0c1225 100%)';
-                }, 400);
+        // Навесить звук на магическую фразу и на кнопку включения фонка
+        function bindExtraSoundTriggers() {
+            const magic = document.getElementById('magicPhrase');
+            if (magic) {
+                magic.removeEventListener('click', magicFunk);
+                magic.addEventListener('click', magicFunk);
+            }
+            const funkBtn = document.getElementById('toggleFunkBtn');
+            if (funkBtn) {
+                funkBtn.removeEventListener('click', funkBtnSound);
+                funkBtn.addEventListener('click', funkBtnSound);
+            }
+        }
+        
+        function magicFunk(e) {
+            // Оригинальная магия + звук
+            funkClickHandler(e);
+            // старый эффект с уведомлением
+            const alertMsg = document.createElement('div');
+            alertMsg.innerText = '⚡ ОНИИИИ ЧАААААН + ФОНК! ⚡';
+            alertMsg.style.position = 'fixed';
+            alertMsg.style.bottom = '20px';
+            alertMsg.style.left = '50%';
+            alertMsg.style.transform = 'translateX(-50%)';
+            alertMsg.style.backgroundColor = '#f97316';
+            alertMsg.style.color = '#0f172a';
+            alertMsg.style.padding = '12px 24px';
+            alertMsg.style.borderRadius = '60px';
+            alertMsg.style.fontWeight = 'bold';
+            alertMsg.style.zIndex = '9999';
+            alertMsg.style.boxShadow = '0 10px 25px rgba(0,0,0,0.3)';
+            document.body.appendChild(alertMsg);
+            setTimeout(() => {
+                alertMsg.style.opacity = '0';
+                setTimeout(() => alertMsg.remove(), 500);
+            }, 1500);
+            document.body.style.background = 'radial-gradient(circle at 30% 10%, #f97316, #0a0f1f)';
+            setTimeout(() => {
+                document.body.style.background = 'linear-gradient(135deg, #0a0f1f 0%, #0c1225 100%)';
+            }, 400);
+        }
+        
+        function funkBtnSound(e) {
+            e.stopPropagation();
+            enableAudioOnFirstClick().then(() => {
+                playFunkClick(); // клик по кнопке тоже фанк
+                toggleFunkBackground();
             });
         }
         
-        console.log("%c🚀 Портфолио Семена Тянки Канекевича загружено! %cОНИИИИ ЧАААААН!", "color: #facc15; font-size: 16px; font-weight: bold;", "color: #f97316; font-size: 14px;");
-        console.table(projectsData.map(p => ({ Название: p.title, Технологии: p.tech.join(", ") })));
-        
+        // Запуск всего
         renderProjects();
+        bindExtraSoundTriggers();
+        // Для любых будущих карточек — обработано в renderProjects, но также можно добавить observer не нужно.
+        console.log("%c🚀 СЕМЕН ТЯНКА КАНЕКЕВИЧ | ФОНК-РЕЖИМ АКТИВИРОВАН | ANDERDINGUS FUNK", "color: #facc15; font-size: 14px; font-weight: bold");
     })();
 </script>
 </body>
